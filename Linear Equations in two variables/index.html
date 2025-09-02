@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Linear Equation Solver (2 Variables)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Linear Equation Solver <span class="muted">(2 Variables)</span></h1>
+      <div class="subtitle">Solve systems of the form <span class="equation">a₁x + b₁y = c₁</span> and <span class="equation">a₂x + b₂y = c₂</span> using Cramer's Rule.</div>
+
+      <div class="grid cols-2">
+        <div>
+          <h3>Enter coefficients</h3>
+          <div class="grid cols-3">
+            <div class="field"><label for="a1">a₁</label><input id="a1" type="number" step="any" placeholder="e.g., 2" /></div>
+            <div class="field"><label for="b1">b₁</label><input id="b1" type="number" step="any" placeholder="e.g., 3" /></div>
+            <div class="field"><label for="c1">c₁</label><input id="c1" type="number" step="any" placeholder="e.g., 7" /></div>
+            <div class="field"><label for="a2">a₂</label><input id="a2" type="number" step="any" placeholder="e.g., 1" /></div>
+            <div class="field"><label for="b2">b₂</label><input id="b2" type="number" step="any" placeholder="e.g., -4" /></div>
+            <div class="field"><label for="c2">c₂</label><input id="c2" type="number" step="any" placeholder="e.g., -2" /></div>
+          </div>
+          <div class="btns">
+            <button class="btn-primary" id="solve">Solve (Enter)</button>
+            <button id="clear">Clear</button>
+            <button id="example">Fill Example</button>
+          </div>
+          <div class="tip">Tip: Press <span class="kbd">Enter</span> to solve.</div>
+        </div>
+
+        <div>
+          <h3>System Preview</h3>
+          <div id="preview" class="equation">a₁x + b₁y = c₁<br>a₂x + b₂y = c₂</div>
+        </div>
+      </div>
+
+      <div id="result" class="result" style="display:none"></div>
+
+      <div class="footer">Built with HTML, CSS, and JS using Cramer's Rule.</div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
